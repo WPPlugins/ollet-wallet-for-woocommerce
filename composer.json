@@ -1,0 +1,42 @@
+{
+	"name": "beautifulplugins/ollet-wallet-for-woocommerce",
+	"description": "Ollet – Wallet for WooCommerce: a secure store wallet with top-ups, wallet payments, refunds as store credit and an auditable ledger.",
+	"homepage": "https://beautifulplugins.com/ollet-wallet-for-woocommerce/",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"prefer-stable": true,
+	"minimum-stability": "stable",
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"phpunit/phpunit": "^9.6",
+		"wp-coding-standards/wpcs": "^3.1"
+	},
+	"autoload": {
+		"psr-4": {
+			"OlletWalletForWooCommerce\\": "includes/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"OlletWalletForWooCommerce\\Tests\\": "tests/"
+		}
+	},
+	"config": {
+		"optimize-autoloader": true,
+		"sort-packages": true,
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"scripts": {
+		"lint": "phpcs",
+		"lint:fix": "phpcbf",
+		"test": "phpunit",
+		"guard": "@php tests/guards/check-invariants.php",
+		"makepot": "wp --allow-root i18n make-pot . languages/ollet-wallet-for-woocommerce.pot --include=ollet-wallet-for-woocommerce.php,uninstall.php,assets,includes,templates --domain=ollet-wallet-for-woocommerce"
+	}
+}

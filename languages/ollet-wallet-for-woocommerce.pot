@@ -1,0 +1,1743 @@
+# Copyright (C) 2026 BeautifulPlugins
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ollet – Wallet for WooCommerce 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ollet-wallet-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T14:08:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ollet-wallet-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: ollet-wallet-for-woocommerce.php
+#: includes/Compat/SystemStatus.php:73
+#: includes/Privacy/Privacy.php:266
+msgid "Ollet – Wallet for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ollet-wallet-for-woocommerce.php
+msgid "https://beautifulplugins.com/ollet-wallet-for-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: ollet-wallet-for-woocommerce.php
+msgid "A secure store wallet for WooCommerce: customer top-ups, wallet payments, refunds as store credit and an auditable, reconcilable ledger."
+msgstr ""
+
+#. Author of the plugin
+#: ollet-wallet-for-woocommerce.php
+msgid "BeautifulPlugins"
+msgstr ""
+
+#. Author URI of the plugin
+#: ollet-wallet-for-woocommerce.php
+msgid "https://beautifulplugins.com"
+msgstr ""
+
+#: includes/Accounts/AccountService.php:175
+msgid "Invalid wallet status."
+msgstr ""
+
+#: includes/Accounts/AccountService.php:194
+#: includes/Holds/HoldService.php:171
+#: includes/Ledger/LedgerService.php:247
+#: includes/Ledger/LedgerService.php:376
+msgid "Wallet account not found."
+msgstr ""
+
+#: includes/Admin/Actions.php:172
+#: includes/Admin/Screens.php:360
+msgid "This customer does not exist."
+msgstr ""
+
+#: includes/Admin/Actions.php:182
+msgid "Please choose a direction and a fund type."
+msgstr ""
+
+#: includes/Admin/Actions.php:185
+msgid "Please give a reason of at least 5 characters. It is kept with the entry."
+msgstr ""
+
+#: includes/Admin/Actions.php:188
+msgid "The form has expired. Please try again."
+msgstr ""
+
+#. translators: %d: number of decimals.
+#: includes/Admin/Actions.php:199
+#, php-format
+msgid "Please enter a valid amount with at most %d decimals."
+msgstr ""
+
+#. translators: %s: threshold amount.
+#: includes/Admin/Actions.php:210
+#, php-format
+msgid "Adjustments of %s or more need the confirmation box to be ticked. Nothing was changed."
+msgstr ""
+
+#: includes/Admin/Actions.php:232
+msgid "This adjustment was already posted. Nothing was changed."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/Admin/Actions.php:240
+#, php-format
+msgid "%s added to the wallet."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/Admin/Actions.php:242
+#, php-format
+msgid "%s removed from the wallet."
+msgstr ""
+
+#: includes/Admin/Actions.php:259
+#: includes/Ledger/LedgerService.php:273
+msgid "Ledger entry not found."
+msgstr ""
+
+#: includes/Admin/Actions.php:262
+#: includes/Admin/Actions.php:299
+msgid "Please give a reason of at least 5 characters."
+msgstr ""
+
+#. translators: %d: entry id.
+#: includes/Admin/Actions.php:271
+#, php-format
+msgid "Correction of entry #%d"
+msgstr ""
+
+#: includes/Admin/Actions.php:281
+#: includes/Ledger/LedgerService.php:387
+msgid "This entry was already reversed."
+msgstr ""
+
+#. translators: 1: original entry id, 2: reversal entry id.
+#: includes/Admin/Actions.php:283
+#, php-format
+msgid "Entry #%1$d reversed by entry #%2$d."
+msgstr ""
+
+#: includes/Admin/Actions.php:306
+msgid "Wallet status updated."
+msgstr ""
+
+#: includes/Admin/Actions.php:323
+msgid "Ledger check complete: everything matches."
+msgstr ""
+
+#. translators: %d: number of issues.
+#: includes/Admin/Actions.php:325
+#, php-format
+msgid "Ledger check complete: %d issue found."
+msgid_plural "Ledger check complete: %d issues found."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Actions.php:337
+msgid "Please confirm that you have a backup."
+msgstr ""
+
+#. translators: %d: number of wallets.
+#: includes/Admin/Actions.php:348
+#, php-format
+msgid "Stored balances rebuilt for %d wallet."
+msgid_plural "Stored balances rebuilt for %d wallets."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Actions.php:349
+msgid "Everything matches now."
+msgstr ""
+
+#: includes/Admin/Actions.php:349
+msgid "Some issues remain: they are in the ledger itself and need a manual review."
+msgstr ""
+
+#: includes/Admin/Actions.php:382
+msgid "Settings saved, with corrections:"
+msgstr ""
+
+#: includes/Admin/Actions.php:384
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Admin/Actions.php:408
+msgid "No customer found with that email, username or ID."
+msgstr ""
+
+#: includes/Admin/Actions.php:424
+#: includes/Gateway/WalletGateway.php:182
+#: includes/Gateway/WalletGateway.php:240
+msgid "The order could not be found."
+msgstr ""
+
+#: includes/Admin/Actions.php:431
+msgid "Nothing is left to return to the wallet for this order."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/Admin/Actions.php:441
+#, php-format
+msgid "Wallet payment returned, order #%s"
+msgstr ""
+
+#. translators: 1: amount, 2: user name.
+#: includes/Admin/Actions.php:451
+#, php-format
+msgid "Ollet: %1$s returned to the customer's wallet by %2$s."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/Admin/Actions.php:457
+#, php-format
+msgid "%s returned to the customer's wallet."
+msgstr ""
+
+#: includes/Admin/Actions.php:505
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:72
+msgid "Overview"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:73
+msgid "Customers"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:74
+#: templates/myaccount/wallet.php:145
+msgid "Transactions"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:75
+msgid "Tools"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:76
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:127
+#: includes/Admin/AdminPage.php:128
+#: includes/Admin/AdminPage.php:153
+#: includes/Admin/AdminPage.php:278
+#: includes/Admin/Screens.php:251
+msgid "Wallets"
+msgstr ""
+
+#: includes/Admin/AdminPage.php:149
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: includes/Admin/AdminPage.php:156
+msgid "Wallet sections"
+msgstr ""
+
+#. translators: 1: number of wallets, 2: currency code, 3: total amount, 4: store currency code.
+#: includes/Admin/AdminPage.php:248
+#, php-format
+msgid "%1$d wallet holds a balance in %2$s (total %3$s), but the store currency is now %4$s. These balances cannot be spent until the store currency is changed back or the balances are settled manually."
+msgid_plural "%1$d wallets hold balances in %2$s (total %3$s), but the store currency is now %4$s. These balances cannot be spent until the store currency is changed back or the balances are settled manually."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: currency code, 2: number of decimals used by wallets.
+#: includes/Admin/AdminPage.php:261
+#, php-format
+msgid "The number of decimals in your WooCommerce currency settings has changed. Wallets in %1$s keep using %2$d decimals so that existing balances stay correct; amounts with more decimals are rejected."
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:71
+#: includes/Admin/Screens.php:664
+msgid "Customer"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:72
+#: includes/Admin/Screens.php:405
+#: includes/Privacy/Privacy.php:162
+#: templates/myaccount/wallet.php:178
+#: templates/myaccount/wallet.php:197
+msgid "Balance"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:73
+#: includes/Admin/Screens.php:409
+msgid "Reserved"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:74
+#: includes/Privacy/Privacy.php:154
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:75
+msgid "Last activity"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:104
+#: templates/myaccount/wallet.php:149
+msgid "All"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:105
+#: includes/Admin/Screens.php:200
+#: includes/Admin/Screens.php:546
+msgid "Active"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:106
+#: includes/Admin/Screens.php:201
+#: includes/Admin/Screens.php:547
+msgid "Locked"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:107
+#: includes/Admin/Screens.php:202
+#: includes/Admin/Screens.php:548
+msgid "Closed"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:151
+msgid "No wallets found. A wallet is created the first time a customer tops up, receives a refund or store credit, or opens the wallet page."
+msgstr ""
+
+#. translators: %d: user id.
+#: includes/Admin/CustomersTable.php:166
+#: includes/Admin/Screens.php:367
+#, php-format
+msgid "Deleted user #%d"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:176
+msgid "View wallet"
+msgstr ""
+
+#: includes/Admin/CustomersTable.php:179
+#: includes/Admin/Screens.php:388
+msgid "Profile"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:114
+#: includes/Admin/Screens.php:805
+#: includes/Admin/UserProfile.php:75
+#: includes/Frontend/MyAccount.php:199
+#: includes/Frontend/MyAccount.php:221
+#: includes/Gateway/BlocksPaymentMethod.php:108
+#: includes/Gateway/WalletGateway.php:71
+#: assets/js/blocks-payment.js:1
+msgid "Wallet"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:139
+msgid "Paid from wallet"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:140
+msgid "Returned to wallet"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:150
+msgid "This order is closed but part of the wallet payment was not returned."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/Admin/OrderMetaBox.php:154
+#, php-format
+msgid "Return %s to wallet"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:160
+msgid "Use the WooCommerce \"Refund\" button and choose \"Refund via Ollet Wallet\" to return money to the wallet."
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:169
+msgid "Top-up credited"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:171
+msgid "Taken back after refund"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:174
+msgid "Already spent (not recovered)"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:178
+msgid "The funds are added to the wallet once the order is paid."
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:183
+msgid "Ledger entries"
+msgstr ""
+
+#: includes/Admin/OrderMetaBox.php:191
+msgid "View customer wallet"
+msgstr ""
+
+#: includes/Admin/Screens.php:148
+msgid "Wallets per page"
+msgstr ""
+
+#: includes/Admin/Screens.php:231
+msgid "Outstanding balance"
+msgstr ""
+
+#: includes/Admin/Screens.php:233
+msgid "What your store owes customers in wallet funds."
+msgstr ""
+
+#: includes/Admin/Screens.php:243
+msgid "Paid in by customers (top-ups)."
+msgstr ""
+
+#: includes/Admin/Screens.php:244
+msgid "Granted by the store (refunds, goodwill)."
+msgstr ""
+
+#. translators: %s: number of wallets with a balance.
+#: includes/Admin/Screens.php:256
+#, php-format
+msgid "%s with a balance"
+msgstr ""
+
+#: includes/Admin/Screens.php:264
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/Admin/Screens.php:269
+#: includes/Admin/Screens.php:878
+msgid "Top-ups"
+msgstr ""
+
+#: includes/Admin/Screens.php:270
+msgid "Spent on orders"
+msgstr ""
+
+#: includes/Admin/Screens.php:271
+msgid "Refunded to wallets"
+msgstr ""
+
+#: includes/Admin/Screens.php:272
+msgid "Credit added by your team"
+msgstr ""
+
+#: includes/Admin/Screens.php:273
+msgid "Removed by your team"
+msgstr ""
+
+#: includes/Admin/Screens.php:274
+msgid "Refunded top-ups taken back"
+msgstr ""
+
+#: includes/Admin/Screens.php:289
+msgid "Ledger health"
+msgstr ""
+
+#: includes/Admin/Screens.php:292
+msgid "All balances match the ledger."
+msgstr ""
+
+#. translators: %d: number of issues.
+#: includes/Admin/Screens.php:297
+#, php-format
+msgid "%d issue found in the last check."
+msgid_plural "%d issues found in the last check."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: date and time.
+#: includes/Admin/Screens.php:304
+#, php-format
+msgid "Last checked: %s"
+msgstr ""
+
+#: includes/Admin/Screens.php:308
+msgid "The ledger has not been checked yet."
+msgstr ""
+
+#: includes/Admin/Screens.php:311
+msgid "Check now"
+msgstr ""
+
+#: includes/Admin/Screens.php:313
+msgid "Wallet balances are a liability: top-ups are usually not revenue until they are spent. Please ask your accountant how to report them."
+msgstr ""
+
+#: includes/Admin/Screens.php:332
+msgid "Open any customer's wallet:"
+msgstr ""
+
+#: includes/Admin/Screens.php:333
+msgid "Email, username or user ID"
+msgstr ""
+
+#: includes/Admin/Screens.php:334
+msgid "Open"
+msgstr ""
+
+#: includes/Admin/Screens.php:342
+msgid "Search wallets"
+msgstr ""
+
+#: includes/Admin/Screens.php:377
+msgid "All wallets"
+msgstr ""
+
+#: includes/Admin/Screens.php:390
+msgid "Orders"
+msgstr ""
+
+#: includes/Admin/Screens.php:392
+msgid "The user account was deleted. Wallet records are kept as financial records."
+msgstr ""
+
+#: includes/Admin/Screens.php:401
+msgid "Available"
+msgstr ""
+
+#: includes/Admin/Screens.php:432
+#: templates/myaccount/wallet.php:122
+msgid "Reserved funds"
+msgstr ""
+
+#: includes/Admin/Screens.php:434
+msgid "Order"
+msgstr ""
+
+#: includes/Admin/Screens.php:434
+#: includes/Admin/Screens.php:667
+#: includes/Privacy/Privacy.php:196
+#: templates/myaccount/wallet.php:177
+#: templates/myaccount/wallet.php:194
+msgid "Amount"
+msgstr ""
+
+#: includes/Admin/Screens.php:434
+msgid "Expires"
+msgstr ""
+
+#: includes/Admin/Screens.php:449
+msgid "Ledger"
+msgstr ""
+
+#: includes/Admin/Screens.php:450
+msgid "Entries can never be edited or deleted. To correct one, reverse it: this adds an opposite entry and keeps both on record."
+msgstr ""
+
+#: includes/Admin/Screens.php:470
+msgid "Adjust balance"
+msgstr ""
+
+#: includes/Admin/Screens.php:472
+msgid "This wallet is closed. Reopen it to make adjustments."
+msgstr ""
+
+#: includes/Admin/Screens.php:481
+#: includes/Admin/Screens.php:611
+msgid "Direction"
+msgstr ""
+
+#: includes/Admin/Screens.php:482
+#: templates/myaccount/wallet.php:66
+msgid "Add funds"
+msgstr ""
+
+#: includes/Admin/Screens.php:483
+msgid "Remove funds"
+msgstr ""
+
+#. translators: %s: currency code.
+#: includes/Admin/Screens.php:491
+#, php-format
+msgid "Amount in %s"
+msgstr ""
+
+#: includes/Admin/Screens.php:497
+#: includes/Admin/Screens.php:617
+#: includes/Privacy/Privacy.php:200
+msgid "Fund type"
+msgstr ""
+
+#: includes/Admin/Screens.php:505
+msgid "Use \"Store credit\" for goodwill and compensation. Use \"Customer funds\" only for money the customer actually paid you, for example a top-up received outside the website."
+msgstr ""
+
+#: includes/Admin/Screens.php:508
+msgid "Internal reason (required)"
+msgstr ""
+
+#: includes/Admin/Screens.php:512
+msgid "Note for the customer (optional)"
+msgstr ""
+
+#: includes/Admin/Screens.php:515
+msgid "Email the customer about this change"
+msgstr ""
+
+#. translators: %s: threshold amount.
+#: includes/Admin/Screens.php:521
+#, php-format
+msgid "I confirm this adjustment of %s or more."
+msgstr ""
+
+#: includes/Admin/Screens.php:526
+msgid "Post adjustment"
+msgstr ""
+
+#: includes/Admin/Screens.php:541
+msgid "Wallet status"
+msgstr ""
+
+#: includes/Admin/Screens.php:543
+msgid "This customer has no wallet yet. It is created with the first transaction."
+msgstr ""
+
+#: includes/Admin/Screens.php:546
+msgid "the customer can top up and pay."
+msgstr ""
+
+#: includes/Admin/Screens.php:547
+msgid "no payments or top-ups; refunds and your adjustments still work."
+msgstr ""
+
+#: includes/Admin/Screens.php:548
+msgid "no activity at all except reversals."
+msgstr ""
+
+#: includes/Admin/Screens.php:555
+msgid "New status"
+msgstr ""
+
+#: includes/Admin/Screens.php:563
+#: includes/Admin/Screens.php:736
+msgid "Reason (required)"
+msgstr ""
+
+#: includes/Admin/Screens.php:566
+msgid "Change status"
+msgstr ""
+
+#: includes/Admin/Screens.php:604
+#: includes/Admin/Screens.php:666
+#: includes/Privacy/Privacy.php:192
+#: templates/emails/customer-wallet-credited.php:44
+#: templates/emails/customer-wallet-debited.php:44
+#: templates/emails/plain/customer-wallet-credited.php:34
+#: templates/emails/plain/customer-wallet-debited.php:34
+msgid "Type"
+msgstr ""
+
+#: includes/Admin/Screens.php:606
+msgid "All types"
+msgstr ""
+
+#: includes/Admin/Screens.php:613
+msgid "In and out"
+msgstr ""
+
+#: includes/Admin/Screens.php:614
+#: templates/myaccount/wallet.php:150
+msgid "Money in"
+msgstr ""
+
+#: includes/Admin/Screens.php:615
+#: templates/myaccount/wallet.php:151
+msgid "Money out"
+msgstr ""
+
+#: includes/Admin/Screens.php:619
+msgid "All fund types"
+msgstr ""
+
+#: includes/Admin/Screens.php:624
+#: includes/Admin/Screens.php:625
+msgid "Customer ID"
+msgstr ""
+
+#: includes/Admin/Screens.php:626
+msgid "Filter"
+msgstr ""
+
+#: includes/Admin/Screens.php:654
+msgid "No entries yet."
+msgstr ""
+
+#: includes/Admin/Screens.php:661
+msgid "Entry"
+msgstr ""
+
+#: includes/Admin/Screens.php:662
+#: templates/myaccount/wallet.php:175
+#: templates/myaccount/wallet.php:184
+msgid "Date"
+msgstr ""
+
+#: includes/Admin/Screens.php:668
+#: includes/Privacy/Privacy.php:204
+msgid "Balance after"
+msgstr ""
+
+#: includes/Admin/Screens.php:669
+msgid "Source"
+msgstr ""
+
+#: includes/Admin/Screens.php:670
+msgid "Notes"
+msgstr ""
+
+#. translators: %d: entry id.
+#: includes/Admin/Screens.php:700
+#, php-format
+msgid "Reverses #%d"
+msgstr ""
+
+#. translators: %s: user display name.
+#: includes/Admin/Screens.php:717
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#: includes/Admin/Screens.php:723
+msgid "Visible to the customer"
+msgstr ""
+
+#: includes/Admin/Screens.php:726
+msgid "Internal, not visible to the customer"
+msgstr ""
+
+#: includes/Admin/Screens.php:730
+msgid "Reverse"
+msgstr ""
+
+#: includes/Admin/Screens.php:735
+msgid "Reason"
+msgstr ""
+
+#: includes/Admin/Screens.php:737
+msgid "Post reversal"
+msgstr ""
+
+#: includes/Admin/Screens.php:763
+#: templates/myaccount/wallet.php:209
+msgid "Newest"
+msgstr ""
+
+#: includes/Admin/Screens.php:766
+msgid "Older entries"
+msgstr ""
+
+#: includes/Admin/Screens.php:781
+msgid "Check the ledger"
+msgstr ""
+
+#: includes/Admin/Screens.php:782
+msgid "Recalculates every wallet from its ledger entries and compares the result with the stored balances, reserved amounts, running balances and captured reservations."
+msgstr ""
+
+#: includes/Admin/Screens.php:786
+msgid "Run check"
+msgstr ""
+
+#. translators: %s: date and time.
+#: includes/Admin/Screens.php:793
+#, php-format
+msgid "Last result (%s)"
+msgstr ""
+
+#. translators: %s: number of ledger entries.
+#: includes/Admin/Screens.php:800
+#, php-format
+msgid "Everything matches. %s ledger entries checked."
+msgstr ""
+
+#: includes/Admin/Screens.php:805
+msgid "Check"
+msgstr ""
+
+#: includes/Admin/Screens.php:805
+msgid "Problem"
+msgstr ""
+
+#: includes/Admin/Screens.php:805
+msgid "Expected"
+msgstr ""
+
+#: includes/Admin/Screens.php:805
+msgid "Stored"
+msgstr ""
+
+#: includes/Admin/Screens.php:819
+msgid "Amounts are shown in the smallest currency unit (for example cents)."
+msgstr ""
+
+#: includes/Admin/Screens.php:825
+msgid "Rebuild stored balances"
+msgstr ""
+
+#: includes/Admin/Screens.php:826
+msgid "If the check reports differences in stored balances, rebuild them from the ledger. Ledger entries themselves are never changed. Use this only after a database restore or a manual database edit."
+msgstr ""
+
+#: includes/Admin/Screens.php:830
+msgid "I have a recent database backup and want to rebuild the stored balances."
+msgstr ""
+
+#: includes/Admin/Screens.php:831
+msgid "Rebuild balances"
+msgstr ""
+
+#: includes/Admin/Screens.php:834
+#: includes/Support/Format.php:114
+msgid "System"
+msgstr ""
+
+#: includes/Admin/Screens.php:837
+msgid "Plugin version"
+msgstr ""
+
+#: includes/Admin/Screens.php:838
+#: includes/Compat/SystemStatus.php:82
+msgid "Database version"
+msgstr ""
+
+#: includes/Admin/Screens.php:839
+#: includes/Compat/SystemStatus.php:87
+msgid "Transactional tables (InnoDB)"
+msgstr ""
+
+#: includes/Admin/Screens.php:839
+msgid "Yes"
+msgstr ""
+
+#: includes/Admin/Screens.php:839
+#: includes/Compat/SystemStatus.php:89
+msgid "No – wallet transactions are disabled"
+msgstr ""
+
+#: includes/Admin/Screens.php:840
+msgid "Wallet currency"
+msgstr ""
+
+#. translators: 1: currency code, 2: number of decimals.
+#: includes/Admin/Screens.php:843
+#, php-format
+msgid "%1$s, %2$d decimals"
+msgstr ""
+
+#: includes/Admin/Screens.php:846
+msgid "Top-up product"
+msgstr ""
+
+#: includes/Admin/Screens.php:851
+msgid "Created with the first top-up"
+msgstr ""
+
+#: includes/Admin/Screens.php:855
+msgid "Tables to convert to InnoDB"
+msgstr ""
+
+#: includes/Admin/Screens.php:881
+msgid "Customer top-ups"
+msgstr ""
+
+#: includes/Admin/Screens.php:882
+msgid "Let customers add funds to their wallet from My Account"
+msgstr ""
+
+#: includes/Admin/Screens.php:885
+#: includes/Support/Settings.php:152
+msgid "Minimum top-up"
+msgstr ""
+
+#: includes/Admin/Screens.php:889
+#: includes/Support/Settings.php:153
+msgid "Maximum top-up"
+msgstr ""
+
+#: includes/Admin/Screens.php:893
+#: templates/myaccount/wallet.php:71
+msgid "Suggested amounts"
+msgstr ""
+
+#: includes/Admin/Screens.php:896
+msgid "Comma separated, up to 8 amounts. Shown as one-click buttons on the wallet page."
+msgstr ""
+
+#: includes/Admin/Screens.php:901
+msgid "Spending and refunds"
+msgstr ""
+
+#: includes/Admin/Screens.php:904
+msgid "Spend first"
+msgstr ""
+
+#: includes/Admin/Screens.php:907
+msgid "Store credit, then customer funds"
+msgstr ""
+
+#: includes/Admin/Screens.php:908
+msgid "Customer funds, then store credit"
+msgstr ""
+
+#: includes/Admin/Screens.php:910
+msgid "Which part of the balance a payment uses first. Refunds always go back to the same fund types the payment used."
+msgstr ""
+
+#: includes/Admin/Screens.php:914
+msgid "Cancelled orders"
+msgstr ""
+
+#: includes/Admin/Screens.php:915
+msgid "Return the wallet payment automatically when a wallet-paid order is cancelled"
+msgstr ""
+
+#: includes/Admin/Screens.php:918
+msgid "Reservation lifetime"
+msgstr ""
+
+#: includes/Admin/Screens.php:920
+msgid "minutes"
+msgstr ""
+
+#: includes/Admin/Screens.php:921
+msgid "Funds reserved for an unpaid order are released after this time."
+msgstr ""
+
+#: includes/Admin/Screens.php:926
+msgid "Safety"
+msgstr ""
+
+#: includes/Admin/Screens.php:929
+msgid "Confirm large adjustments"
+msgstr ""
+
+#: includes/Admin/Screens.php:932
+msgid "Manual adjustments of this amount or more need an extra confirmation. Leave empty to turn off."
+msgstr ""
+
+#: includes/Admin/Screens.php:936
+msgid "Weekly ledger check"
+msgstr ""
+
+#: includes/Admin/Screens.php:937
+msgid "Check the ledger every week and email the site administrator if anything does not match"
+msgstr ""
+
+#: includes/Admin/Screens.php:941
+msgid "Data"
+msgstr ""
+
+#: includes/Admin/Screens.php:944
+msgid "On uninstall"
+msgstr ""
+
+#: includes/Admin/Screens.php:946
+msgid "Delete all wallet data when the plugin is deleted"
+msgstr ""
+
+#: includes/Admin/Screens.php:947
+msgid "This permanently removes every balance and transaction record. Wallet balances are money you owe your customers; keep a backup and check your record-keeping obligations first."
+msgstr ""
+
+#. translators: 1: link to payment settings, 2: link to email settings.
+#: includes/Admin/Screens.php:956
+#, php-format
+msgid "The wallet payment method is configured in <a href=\"%1$s\">Payments</a>; customer emails in <a href=\"%2$s\">Emails</a>."
+msgstr ""
+
+#: includes/Admin/Screens.php:962
+msgid "Save settings"
+msgstr ""
+
+#: includes/Admin/UserProfile.php:78
+#: templates/emails/customer-wallet-credited.php:54
+#: templates/emails/customer-wallet-debited.php:54
+#: templates/emails/plain/customer-wallet-credited.php:38
+#: templates/emails/plain/customer-wallet-debited.php:38
+#: templates/myaccount/wallet.php:40
+msgid "Available balance"
+msgstr ""
+
+#. translators: %s: reserved amount.
+#: includes/Admin/UserProfile.php:85
+#, php-format
+msgid "(%s reserved)"
+msgstr ""
+
+#: includes/Admin/UserProfile.php:89
+msgid "Open wallet"
+msgstr ""
+
+#: includes/Compat/SystemStatus.php:77
+msgid "Version"
+msgstr ""
+
+#: includes/Compat/SystemStatus.php:92
+msgid "Template overrides"
+msgstr ""
+
+#. translators: 1: file, 2: theme version, 3: core version.
+#: includes/Compat/SystemStatus.php:103
+#, php-format
+msgid "%1$s version %2$s is out of date. The core version is %3$s."
+msgstr ""
+
+#: includes/Emails/WalletCreditedEmail.php:28
+msgid "Wallet credited"
+msgstr ""
+
+#: includes/Emails/WalletCreditedEmail.php:29
+msgid "Sent to customers when money is added to their wallet: a paid top-up, a refund to the wallet or store credit from your team."
+msgstr ""
+
+#: includes/Emails/WalletCreditedEmail.php:49
+msgid "{amount} was added to your {site_title} wallet"
+msgstr ""
+
+#: includes/Emails/WalletCreditedEmail.php:58
+msgid "Your wallet has been credited"
+msgstr ""
+
+#: includes/Emails/WalletCreditedEmail.php:67
+msgid "You can use your wallet balance at checkout."
+msgstr ""
+
+#: includes/Emails/WalletDebitedEmail.php:29
+msgid "Wallet debited"
+msgstr ""
+
+#: includes/Emails/WalletDebitedEmail.php:30
+msgid "Sent to customers when your team removes money from their wallet or a refunded top-up is taken back. Not sent for order payments, which are covered by the order emails."
+msgstr ""
+
+#: includes/Emails/WalletDebitedEmail.php:50
+msgid "{amount} was removed from your {site_title} wallet"
+msgstr ""
+
+#: includes/Emails/WalletDebitedEmail.php:59
+msgid "Your wallet balance has changed"
+msgstr ""
+
+#: includes/Emails/WalletDebitedEmail.php:68
+msgid "If you have any questions about this change, please reply to this email."
+msgstr ""
+
+#. translators: 1: extension id, 2: required API version, 3: available API version.
+#: includes/Extension/Registry.php:136
+#, php-format
+msgid "The Ollet extension \"%1$s\" was not loaded: it requires Ollet extension API %2$s, but this version of Ollet provides %3$s. Please update both plugins."
+msgstr ""
+
+#: includes/Gateway/BlocksPaymentMethod.php:109
+#: includes/Gateway/WalletGateway.php:78
+msgid "Pay instantly with your store wallet balance."
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:40
+msgid "Ollet Wallet"
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:41
+msgid "Customers pay with the balance of their store wallet. Only shown to logged-in customers whose available balance covers the order total."
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:62
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:64
+msgid "Allow customers to pay with their wallet"
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:68
+msgid "Title"
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:70
+msgid "The name customers see at checkout."
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:75
+msgid "Description"
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:77
+msgid "Shown below the title at checkout, above the available balance."
+msgstr ""
+
+#. translators: %s: available wallet balance.
+#: includes/Gateway/WalletGateway.php:167
+#: assets/js/blocks-payment.js:2
+#, php-format,js-format
+msgid "Available balance: %s"
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:188
+msgid "Please log in to the account that placed this order to pay with its wallet."
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:191
+msgid "A wallet top-up cannot be paid with the wallet itself."
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:197
+msgid "Your wallet balance is not enough to pay for this order. Please choose another payment method."
+msgstr ""
+
+#. translators: %s: error code.
+#: includes/Gateway/WalletGateway.php:201
+#, php-format
+msgid "Ollet: wallet payment failed (%s)."
+msgstr ""
+
+#. translators: 1: amount, 2: ledger transaction id.
+#: includes/Gateway/WalletGateway.php:210
+#, php-format
+msgid "Ollet: %1$s paid from the customer's wallet (transaction %2$s)."
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:244
+msgid "This refund cannot be returned to the wallet."
+msgstr ""
+
+#: includes/Gateway/WalletGateway.php:249
+msgid "The refund amount is not valid."
+msgstr ""
+
+#. translators: 1: order number, 2: refund reason.
+#: includes/Gateway/WalletGateway.php:256
+#, php-format
+msgid "Refund for order #%1$s: %2$s"
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/Gateway/WalletGateway.php:258
+#, php-format
+msgid "Refund for order #%s"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/Gateway/WalletGateway.php:267
+#, php-format
+msgid "Ollet: %s refunded to the customer's wallet."
+msgstr ""
+
+#: includes/Holds/HoldService.php:145
+#: includes/Ledger/LedgerService.php:239
+#: includes/Ledger/LedgerService.php:319
+msgid "Wallet transactions are currently unavailable."
+msgstr ""
+
+#: includes/Holds/HoldService.php:148
+#: includes/Ledger/LedgerService.php:328
+msgid "The amount must be greater than zero."
+msgstr ""
+
+#: includes/Holds/HoldService.php:151
+#: includes/Ledger/LedgerService.php:331
+msgid "The amount does not match the wallet currency precision."
+msgstr ""
+
+#: includes/Holds/HoldService.php:156
+#: includes/Ledger/LedgerService.php:355
+msgid "Invalid idempotency key."
+msgstr ""
+
+#: includes/Holds/HoldService.php:174
+#: includes/Ledger/LedgerService.php:501
+msgid "This wallet is locked."
+msgstr ""
+
+#: includes/Holds/HoldService.php:179
+#: includes/Ledger/LedgerService.php:483
+msgid "This idempotency key was already used for a different wallet transaction."
+msgstr ""
+
+#: includes/Holds/HoldService.php:182
+msgid "The wallet payment for this order was already taken."
+msgstr ""
+
+#: includes/Holds/HoldService.php:192
+#: includes/Ledger/LedgerService.php:421
+#: includes/Ledger/LedgerService.php:454
+#: includes/Ledger/LedgerService.php:520
+#: includes/Ledger/LedgerService.php:543
+#: includes/Ledger/LedgerService.php:549
+msgid "Insufficient wallet balance."
+msgstr ""
+
+#: includes/Holds/HoldService.php:242
+#: includes/Holds/HoldService.php:289
+#: includes/Holds/HoldService.php:300
+msgid "The reserved wallet funds were not found."
+msgstr ""
+
+#: includes/Holds/HoldService.php:284
+msgid "Invalid hold status."
+msgstr ""
+
+#: includes/Holds/HoldService.php:308
+#: includes/Holds/HoldService.php:352
+#: includes/Ledger/LedgerService.php:221
+#: includes/Ledger/LedgerService.php:256
+msgid "The wallet could not be updated. Please try again."
+msgstr ""
+
+#: includes/Install/Installer.php:111
+msgid "Ollet has disabled all wallet transactions because its database tables are missing or do not use the InnoDB storage engine, which is required to keep balances accurate. Please contact your host or convert the Ollet tables to InnoDB."
+msgstr ""
+
+#: includes/Ledger/FundTypes.php:32
+msgid "Store credit"
+msgstr ""
+
+#: includes/Ledger/FundTypes.php:33
+msgid "Customer funds"
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:180
+msgid "This wallet transaction is not allowed."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:204
+msgid "The amount is not valid."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:211
+msgid "This wallet transaction was already processed."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:276
+msgid "A reversal entry cannot be reversed. Post a new adjustment instead."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:322
+msgid "A wallet requires a registered customer."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:325
+msgid "Invalid transaction type."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:334
+msgid "Unknown transaction reason."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:337
+msgid "A fund type is required for credits."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:340
+msgid "Unknown fund type."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:346
+#: includes/Ledger/LedgerService.php:351
+msgid "Invalid fund allocation."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:358
+msgid "Invalid transaction source."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:361
+msgid "A hold can only be captured by a debit."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:399
+msgid "The reserved wallet funds are no longer available."
+msgstr ""
+
+#: includes/Ledger/LedgerService.php:498
+msgid "This wallet is closed."
+msgstr ""
+
+#: includes/Ledger/Reasons.php:37
+msgid "Top-up"
+msgstr ""
+
+#: includes/Ledger/Reasons.php:38
+msgid "Top-up reversal"
+msgstr ""
+
+#: includes/Ledger/Reasons.php:39
+msgid "Order payment"
+msgstr ""
+
+#: includes/Ledger/Reasons.php:40
+msgid "Order refund"
+msgstr ""
+
+#: includes/Ledger/Reasons.php:41
+msgid "Adjustment"
+msgstr ""
+
+#: includes/Ledger/Reasons.php:42
+msgid "Cashback"
+msgstr ""
+
+#: includes/Ledger/Reasons.php:43
+msgid "Reversal"
+msgstr ""
+
+#. translators: 1: site name, 2: number of issues.
+#: includes/Ledger/ScheduledReconciliation.php:96
+#, php-format
+msgid "[%1$s] Wallet ledger check found %2$d issue"
+msgid_plural "[%1$s] Wallet ledger check found %2$d issues"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: URL of the Tools tab.
+#: includes/Ledger/ScheduledReconciliation.php:99
+#, php-format
+msgid ""
+"The weekly wallet ledger check found stored balances that do not match the ledger.\n"
+"\n"
+"Review the details and rebuild the balances here:\n"
+"%s\n"
+"\n"
+"This email was sent by Ollet – Wallet for WooCommerce because the weekly ledger check is enabled."
+msgstr ""
+
+#: includes/Orders/OrderPayments.php:115
+msgid "Please log in to pay with your wallet."
+msgstr ""
+
+#: includes/Orders/OrderPayments.php:118
+msgid "Your wallet cannot be used to pay in this currency."
+msgstr ""
+
+#: includes/Orders/OrderPayments.php:123
+msgid "The order total could not be read."
+msgstr ""
+
+#: includes/Orders/OrderPayments.php:126
+msgid "There is nothing to pay for this order."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/Orders/OrderPayments.php:134
+#, php-format
+msgid "Payment for order #%s"
+msgstr ""
+
+#: includes/Orders/OrderPayments.php:209
+msgid "The refund amount must be greater than zero."
+msgstr ""
+
+#. translators: %s: amount that can still be refunded.
+#: includes/Orders/OrderPayments.php:227
+#, php-format
+msgid "Only %s paid from the wallet can still be refunded to it."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/Orders/OrderPayments.php:291
+#, php-format
+msgid "Order #%s cancelled"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/Orders/OrderPayments.php:297
+#, php-format
+msgid "Ollet: the wallet payment could not be returned automatically: %s"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/Orders/OrderPayments.php:302
+#, php-format
+msgid "Ollet: order cancelled, %s returned to the customer's wallet."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:107
+#: includes/Privacy/Privacy.php:122
+#: includes/Privacy/Privacy.php:174
+#: includes/Privacy/Privacy.php:262
+msgid "Store wallet"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:158
+msgid "Currency"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:184
+msgid "Store wallet transactions"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:188
+msgid "Date (UTC)"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:208
+msgid "Note"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:247
+msgid "Store wallet transactions (amounts, dates and balances) were kept because they are financial records. Their notes were removed."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:261
+msgid "Ollet stores wallet records for customers with an account. Adjust this text to your store."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:263
+msgid "If you use your store wallet, we keep a record of your wallet balance and of every transaction (top-ups, payments, refunds and store credit) with its date, amount, the related order and any note. We need these records to provide the wallet and to meet our accounting obligations, so they are kept even if you ask us to delete your personal data; in that case we remove the notes and keep the amounts."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:264
+msgid "Wallet data is stored on our website only and is not shared with third parties by the wallet. You can request an export of your wallet data at any time."
+msgstr ""
+
+#. translators: %s: minimum PHP version.
+#: includes/Requirements.php:100
+#, php-format
+msgid "PHP %s or newer is required."
+msgstr ""
+
+#: includes/Requirements.php:102
+msgid "A 64-bit PHP build is required to store wallet amounts safely."
+msgstr ""
+
+#. translators: %s: minimum WordPress version.
+#: includes/Requirements.php:105
+#, php-format
+msgid "WordPress %s or newer is required."
+msgstr ""
+
+#: includes/Requirements.php:107
+msgid "WooCommerce must be installed and active."
+msgstr ""
+
+#. translators: %s: minimum WooCommerce version.
+#: includes/Requirements.php:110
+#, php-format
+msgid "WooCommerce %s or newer is required."
+msgstr ""
+
+#: includes/Requirements.php:126
+msgid "Ollet – Wallet for WooCommerce is inactive because its requirements are not met:"
+msgstr ""
+
+#: includes/Rest/RestApi.php:159
+msgid "Return entries older than this entry id (cursor)."
+msgstr ""
+
+#: includes/Rest/RestApi.php:266
+msgid "Decimal string in the store currency, e.g. \"12.50\"."
+msgstr ""
+
+#: includes/Rest/RestApi.php:277
+msgid "Internal reason, kept with the entry."
+msgstr ""
+
+#: includes/Rest/RestApi.php:285
+msgid "Note visible to the customer."
+msgstr ""
+
+#: includes/Rest/RestApi.php:348
+msgid "You must be logged in."
+msgstr ""
+
+#: includes/Rest/RestApi.php:357
+msgid "Sorry, you are not allowed to view wallets."
+msgstr ""
+
+#: includes/Rest/RestApi.php:366
+msgid "Sorry, you are not allowed to manage wallets."
+msgstr ""
+
+#: includes/Rest/RestApi.php:447
+#: includes/Rest/RestApi.php:477
+msgid "Customer not found."
+msgstr ""
+
+#: includes/Rest/RestApi.php:472
+msgid "Send a unique Idempotency-Key header (up to 100 letters, digits, \".\", \"_\", \":\" or \"-\") with every adjustment."
+msgstr ""
+
+#. translators: %d: number of decimals.
+#: includes/Rest/RestApi.php:487
+#, php-format
+msgid "The amount must be a positive decimal string with at most %d decimals."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/Support/Format.php:108
+#: templates/myaccount/wallet.php:130
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: includes/Support/Format.php:111
+msgid "Store team"
+msgstr ""
+
+#: includes/Support/Format.php:112
+msgid "API"
+msgstr ""
+
+#: includes/Support/Format.php:113
+msgid "Command line"
+msgstr ""
+
+#: includes/Support/Settings.php:154
+msgid "Confirmation threshold"
+msgstr ""
+
+#. translators: %s: setting label.
+#: includes/Support/Settings.php:172
+#, php-format
+msgid "%s must be an amount greater than zero."
+msgstr ""
+
+#: includes/Support/Settings.php:178
+msgid "The minimum top-up cannot be larger than the maximum top-up."
+msgstr ""
+
+#. translators: %s: the invalid preset value.
+#: includes/Support/Settings.php:193
+#, php-format
+msgid "The preset amount \"%s\" is not valid and was removed."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:147
+msgid "Wallet top-ups are currently not available."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:150
+#: includes/TopUp/TopUpCart.php:265
+#: includes/TopUp/TopUpCart.php:371
+msgid "Please log in to add funds to your wallet."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:154
+#: templates/myaccount/wallet.php:51
+msgid "Your wallet is locked. Please contact us for help."
+msgstr ""
+
+#. translators: %d: number of decimals allowed.
+#: includes/TopUp/TopUpCart.php:175
+#, php-format
+msgid "Please enter a valid amount with at most %d decimal."
+msgid_plural "Please enter a valid amount with at most %d decimals."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: minimum amount.
+#: includes/TopUp/TopUpCart.php:182
+#, php-format
+msgid "The minimum top-up is %s."
+msgstr ""
+
+#. translators: %s: maximum amount.
+#: includes/TopUp/TopUpCart.php:186
+#, php-format
+msgid "The maximum top-up is %s."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:209
+msgid "The cart is not available. Please try again."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:216
+msgid "Wallet top-ups are paid on their own. Please complete or empty your current cart first."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:222
+msgid "Top-ups are being set up. Please try again in a moment."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:246
+msgid "The top-up could not be added to your cart."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:261
+msgid "Your session has expired. Please try again."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:292
+msgid "Please add funds from the wallet page in your account."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:296
+msgid "Your cart contains a wallet top-up, which is paid on its own. Please complete or remove it first."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:337
+msgid "Added to your wallet"
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:356
+msgid "Coupons cannot be used for wallet top-ups."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:375
+msgid "A wallet top-up must be paid on its own. Please remove the other products from your cart."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:379
+msgid "Coupons cannot be used for wallet top-ups and were removed."
+msgstr ""
+
+#: includes/TopUp/TopUpCart.php:408
+#: includes/TopUp/TopUpProduct.php:89
+msgid "Wallet top-up"
+msgstr ""
+
+#: includes/TopUp/TopUpFulfilment.php:191
+msgid "Ollet: this top-up was not credited because the order has no customer account. Please assign a customer and add the funds manually."
+msgstr ""
+
+#. translators: 1: order currency, 2: wallet currency.
+#: includes/TopUp/TopUpFulfilment.php:202
+#, php-format
+msgid "Ollet: this top-up was not credited because the order currency (%1$s) differs from the wallet currency (%2$s). Please add the funds manually."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/TopUp/TopUpFulfilment.php:234
+#, php-format
+msgid "Top-up, order #%s"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/TopUp/TopUpFulfilment.php:244
+#, php-format
+msgid "Ollet: the top-up could not be credited: %s Please check the wallet and add the funds manually if needed."
+msgstr ""
+
+#. translators: 1: amount, 2: ledger entry id.
+#: includes/TopUp/TopUpFulfilment.php:256
+#, php-format
+msgid "Ollet: %1$s added to the customer's wallet (entry #%2$d)."
+msgstr ""
+
+#. translators: 1: requested amount, 2: credited amount.
+#: includes/TopUp/TopUpFulfilment.php:265
+#, php-format
+msgid "Ollet: the customer requested %1$s but only %2$s was charged for the top-up, so %2$s was credited."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/TopUp/TopUpFulfilment.php:327
+#, php-format
+msgid "Top-up refunded, order #%s"
+msgstr ""
+
+#: includes/TopUp/TopUpFulfilment.php:344
+msgid "Ollet: the refunded top-up could not be removed from the wallet. Please review the customer's wallet."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/TopUp/TopUpFulfilment.php:352
+#, php-format
+msgid "Ollet: %s removed from the customer's wallet because the top-up was refunded."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/TopUp/TopUpFulfilment.php:362
+#, php-format
+msgid "Ollet: %s of the refunded top-up had already been spent and could not be removed from the wallet. The wallet was not taken below zero; please review this refund."
+msgstr ""
+
+#: includes/TopUp/TopUpFulfilment.php:390
+msgid "Ollet: the order was cancelled after the top-up was credited. The wallet funds were kept because cancelling does not return the payment. Refund the order to remove them."
+msgstr ""
+
+#: includes/TopUp/TopUpProduct.php:192
+msgid "Ollet wallet top-up"
+msgstr ""
+
+#. translators: %s: customer first name or display name.
+#: templates/emails/customer-wallet-credited.php:31
+#: templates/emails/customer-wallet-debited.php:31
+#: templates/emails/plain/customer-wallet-credited.php:30
+#: templates/emails/plain/customer-wallet-debited.php:30
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#. translators: %s: amount.
+#: templates/emails/customer-wallet-credited.php:37
+#: templates/emails/plain/customer-wallet-credited.php:32
+#, php-format
+msgid "We have added %s to your wallet."
+msgstr ""
+
+#: templates/emails/customer-wallet-credited.php:49
+#: templates/emails/customer-wallet-debited.php:49
+#: templates/emails/plain/customer-wallet-credited.php:36
+#: templates/emails/plain/customer-wallet-debited.php:36
+#: templates/myaccount/wallet.php:176
+#: templates/myaccount/wallet.php:187
+msgid "Details"
+msgstr ""
+
+#: templates/emails/customer-wallet-credited.php:60
+#: templates/emails/customer-wallet-debited.php:60
+#: templates/emails/plain/customer-wallet-credited.php:40
+#: templates/emails/plain/customer-wallet-debited.php:40
+msgid "View your wallet"
+msgstr ""
+
+#. translators: %s: amount.
+#: templates/emails/customer-wallet-debited.php:37
+#: templates/emails/plain/customer-wallet-debited.php:32
+#, php-format
+msgid "%s was removed from your wallet."
+msgstr ""
+
+#. translators: %s: amount reserved for pending orders.
+#: templates/myaccount/wallet.php:46
+#, php-format
+msgid "%s reserved for pending orders"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: templates/myaccount/wallet.php:84
+#, php-format
+msgid "Amount (%s)"
+msgstr ""
+
+#. translators: 1: minimum amount, 2: maximum amount.
+#: templates/myaccount/wallet.php:102
+#, php-format
+msgid "Between %1$s and %2$s."
+msgstr ""
+
+#: templates/myaccount/wallet.php:112
+msgid "Continue to payment"
+msgstr ""
+
+#: templates/myaccount/wallet.php:132
+msgid "Pending payment"
+msgstr ""
+
+#: templates/myaccount/wallet.php:146
+msgid "Filter transactions"
+msgstr ""
+
+#: templates/myaccount/wallet.php:165
+msgid "No older transactions."
+msgstr ""
+
+#: templates/myaccount/wallet.php:167
+msgid "No transactions yet. Funds you add, refunds and store credit will appear here."
+msgstr ""
+
+#: templates/myaccount/wallet.php:207
+msgid "Transaction pages"
+msgstr ""
+
+#: templates/myaccount/wallet.php:225
+msgid "Older transactions"
+msgstr ""
